@@ -310,7 +310,9 @@ $RECYCLE.BIN/
 .env.development
 .env.test
 .env.production
+.env.staging
 .envrc
+!.env.example
 
 # Secret keys and credentials
 *.pem
